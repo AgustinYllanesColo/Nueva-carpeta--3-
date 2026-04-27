@@ -1,0 +1,10 @@
+{
+  "name": "servi-tec-landing",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Landing estatica para servicio tecnico de bombas de agua Servi-Tec.",
+  "scripts": {
+    "test": "node --check site-config.js && node --check script.js && node --check scripts/production-check.js",
+    "audit:production": "node scripts/production-check.js"
+  }
+}

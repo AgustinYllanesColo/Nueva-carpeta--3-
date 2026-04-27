@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Servi-Tec | Servicio Técnico 24hs en Buenos Aires</title>
+    <meta
+      name="description"
+      content="Servicio técnico urgente para bombas de agua y equipos ROWA en Buenos Aires. Soluciones rápidas y efectivas para hogares y comercios."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Servi-Tec",
+        "description": "Servicio técnico 24 hs para bombas de agua, presurizadoras y equipos ROWA en Buenos Aires.",
+        "areaServed": ["CABA", "GBA Norte", "GBA Sur", "GBA Oeste"],
+        "openingHours": "Mo-Su 00:00-23:59",
+        "priceRange": "$$",
+        "serviceType": "Servicio técnico de bombas de agua"
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Servi-Tec inicio">
+        <div class="brand-mark">ST</div>
+        <span>
+          <strong>Servi-Tec</strong>
+          <small>Operativo 24/7</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#urgencias">Urgencias</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <a class="header-cta js-whatsapp" href="#contacto" data-message="Hola Servi-Tec, necesito asistencia urgente.">
+        Atención Inmediata
+      </a>
+    </header>
+
+    <main id="inicio">
+      <section class="hero-section reveal">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <span class="status-pill">
+              <span class="live-dot"></span>
+              Técnicos Activos en Zona
+            </span>
+            <h1>Suministro estable. Cero pausas.</h1>
+            <p>
+              Servicio técnico especializado en bombas ROWA y presurizadoras en Buenos Aires. 
+              Recuperamos el flujo de agua en hogares y comercios de forma urgente.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary js-whatsapp" href="#contacto" data-message="Hola Servi-Tec, tengo una urgencia con una bomba de agua.">
+                Resolver ahora
+              </a>
+              <a class="btn btn-secondary" href="#urgencias">
+                Diagnóstico Rápido
+              </a>
+            </div>
+
+            <div class="conversion-strip">
+              <span>Atención 24/7</span>
+              <span>Cobertura total BA</span>
+              <span>Especialistas ROWA</span>
+              <span>Garantía técnica</span>
+            </div>
+          </div>
+
+          <div class="hero-right reveal">
+            <div class="premium-card">
+              <div class="premium-card-image">
+                <img src="assets/hero-pump.png" alt="Equipo Presurizador Premium" />
+              </div>
+              <div class="premium-card-panel">
+                <div class="console-header">
+                  <span>Estado Operativo</span>
+                  <strong>Prioridad Alta</strong>
+                </div>
+                
+                <div class="console-metrics">
+                  <div>
+                    <small>Unidades Libres</small>
+                    <strong id="pressureValue">3</strong>
+                  </div>
+                  <div>
+                    <small>Tiempo Estimado</small>
+                    <strong>~45m</strong>
+                  </div>
+                </div>
+
+                <a class="console-cta js-whatsapp" href="#contacto" data-message="Hola Servi-Tec, necesito técnico urgente para revisión de equipo.">
+                  Solicitar Despacho Inmediato
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-banner reveal">
+        <div class="trust-content">
+          <div class="trust-rating">
+            <div class="stars">
+              <svg width="20" height="20" fill="var(--accent-amber)" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="20" height="20" fill="var(--accent-amber)" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="20" height="20" fill="var(--accent-amber)" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="20" height="20" fill="var(--accent-amber)" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg width="20" height="20" fill="var(--accent-amber)" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <span><strong>4.9/5</strong> Promedio en +150 reseñas</span>
+          </div>
+          <div class="trust-logos">
+            <span class="trust-badge">Servicio Técnico Especializado</span>
+            <strong class="brand-rowa">ROWA</strong>
+          </div>
+        </div>
+
+      <section class="quick-help reveal">
+        <a class="quick-card js-whatsapp" href="#contacto" data-message="Hola Servi-Tec, estoy sin agua y necesito asistencia.">
+          <span>01</span>
+          <strong>Sin Suministro</strong>
+          <small>Asistencia inmediata para cortes totales.</small>
+        </a>
+        <a class="quick-card js-whatsapp" href="#contacto" data-message="Hola Servi-Tec, tengo baja presión de agua.">
+          <span>02</span>
+          <strong>Baja Presión</strong>
+          <small>Recuperación de caudal normal.</small>
+        </a>
+        <a class="quick-card js-whatsapp" href="#contacto" data-message="Hola Servi-Tec, mi bomba ROWA falla.">
+          <span>03</span>
+          <strong>Falla de Equipo</strong>
+          <small>Ruido, pérdida o parada total.</small>
+        </a>
+      </section>
+
+      <section id="urgencias" class="section reveal">
+        <div class="section-heading">
+          <span class="eyebrow">Diagnóstico Inteligente</span>
+          <h2>Acelera la respuesta</h2>
+          <p>
+            Selecciona el síntoma que mejor describa tu problema. Esto permite a nuestro equipo preparar los repuestos correctos antes de llegar.
+          </p>
+        </div>
+
+        <div class="problem-grid">
+          <button class="problem-card active" type="button" data-problem="Sin agua total en mi propiedad">
+            <span class="problem-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </span>
+            <span class="card-check">Seleccionado</span>
+            <strong>Corte Total</strong>
+            <small>Sin suministro de agua en toda la instalación.</small>
+          </button>
+          <button class="problem-card" type="button" data-problem="Tengo muy baja presión">
+            <span class="problem-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+            </span>
+            <span class="card-check">Seleccionado</span>
+            <strong>Baja Presión</strong>
+            <small>Caudal insuficiente en duchas o canillas.</small>
+          </button>
+          <button class="problem-card" type="button" data-problem="La bomba no arranca">
+            <span class="problem-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18.36 6.64a9 9 0 1 1-12.73 0"/><line x1="12" y1="2" x2="12" y2="12"/></svg>
+            </span>
+            <span class="card-check">Seleccionado</span>
+            <strong>Falla Eléctrica</strong>
+            <small>Equipo muerto, no emite sonido ni arranca.</small>
+          </button>
+          <button class="problem-card" type="button" data-problem="La bomba prende y apaga todo el tiempo">
+            <span class="problem-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+            </span>
+            <span class="card-check">Seleccionado</span>
+            <strong>Ciclo Corto</strong>
+            <small>El equipo no estabiliza y cicla constantemente.</small>
+          </button>
+          <button class="problem-card" type="button" data-problem="Ruido fuerte en la bomba">
+            <span class="problem-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            </span>
+            <span class="card-check">Seleccionado</span>
+            <strong>Ruido / Vibración</strong>
+            <small>Sonidos metálicos, golpes o zumbidos fuertes.</small>
+          </button>
+          <button class="problem-card" type="button" data-problem="Pérdida de agua en el equipo">
+            <span class="problem-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+            </span>
+            <span class="card-check">Seleccionado</span>
+            <strong>Fuga de Agua</strong>
+            <small>Goteo constante o charco cerca de la instalación.</small>
+          </button>
+        </div>
+
+        <div class="diagnosis-card reveal">
+          <div>
+            <h3>Reporte preparado</h3>
+            <div class="message-preview">
+              <span>Se enviará por WhatsApp:</span>
+              <strong id="messagePreview">Sin agua total en mi propiedad</strong>
+            </div>
+          </div>
+          <a class="btn btn-primary js-whatsapp" href="#contacto" id="diagnosisCta">
+            Despachar Reporte
+          </a>
+        </div>
+      </section>
+
+      <section id="servicios" class="section reveal">
+        <div class="section-heading">
+          <span class="eyebrow">Expertise Técnico</span>
+          <h2>Soluciones definitivas.</h2>
+          <p>
+            No realizamos parches. Resolvemos el problema de raíz para garantizar la continuidad operativa de su instalación.
+          </p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <span>Diagnóstico Avanzado</span>
+            <h3>Bombas ROWA</h3>
+            <p>Expertos en la línea ROWA. Solucionamos problemas de sensores, placas y bobinados de manera precisa.</p>
+          </article>
+          <article class="service-card">
+            <span>Urgencia</span>
+            <h3>Recambio Exprés</h3>
+            <p>Sustitución inmediata de equipos averiados para minimizar el tiempo de inactividad comercial o doméstico.</p>
+          </article>
+          <article class="service-card">
+            <span>Estabilidad</span>
+            <h3>Presurización</h3>
+            <p>Calibración y diseño de sistemas presurizadores para garantizar caudal uniforme en todas las bocas.</p>
+          </article>
+          <article class="service-card">
+            <span>Prevención</span>
+            <h3>Mantenimiento</h3>
+            <p>Programas de revisión para edificios y locales gastronómicos. Prevenga paradas costosas.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="proceso" class="section reveal">
+        <div class="proof-section">
+          <div>
+            <span class="eyebrow">Flujo Operativo</span>
+            <h2>Cómo resolvemos tu urgencia</h2>
+            <p style="color: var(--text-secondary); line-height: 1.6; margin-top: 16px;">
+              Nuestro protocolo está diseñado para la máxima eficiencia. Desde el primer mensaje hasta la restitución del servicio.
+            </p>
+          </div>
+          <div class="proof-slots">
+            <div class="proof-slot">
+              <span>1</span>
+              <div>
+                <strong>Contacto Inicial</strong>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 4px;">Envías el síntoma y ubicación por WhatsApp. Analizamos viabilidad instantánea.</p>
+              </div>
+            </div>
+            <div class="proof-slot">
+              <span>2</span>
+              <div>
+                <strong>Despliegue Técnico</strong>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 4px;">Un especialista se dirige a tu ubicación con herramientas e insumos frecuentes.</p>
+              </div>
+            </div>
+            <div class="proof-slot">
+              <span>3</span>
+              <div>
+                <strong>Solución en Sitio</strong>
+                <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 4px;">Diagnóstico exacto y reparación in-situ para restaurar la presión inmediatamente.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacto" class="contact-section reveal">
+        <div class="contact-card">
+          <span class="eyebrow" style="margin: 0 auto 16px;">Contacto</span>
+          <h2 style="margin-bottom: 24px;">Soporte Técnico Disponible.</h2>
+          <p>
+            No dejes que una falla paralice tu día. Escribinos ahora y coordinemos una revisión técnica.
+          </p>
+          <div class="contact-actions">
+            <a class="btn btn-primary js-whatsapp" href="#contacto" data-message="Hola Servi-Tec, necesito coordinar una visita técnica.">
+              Abrir WhatsApp
+            </a>
+            <a class="btn btn-secondary js-phone-link" href="tel:">
+              Llamada Directa
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <a class="floating-whatsapp js-whatsapp" href="#contacto" data-message="Hola Servi-Tec, necesito servicio técnico urgente.">
+      Contactar 24/7
+    </a>
+
+    <nav class="mobile-action-bar">
+      <a class="mobile-action-secondary js-phone-link" href="tel:">Llamar</a>
+      <a class="mobile-action-primary js-whatsapp" href="#contacto" data-message="Hola Servi-Tec, necesito ayuda urgente.">WhatsApp</a>
+    </nav>
+
+    <script src="site-config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
